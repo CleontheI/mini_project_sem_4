@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "tictactoe_msgs__rs",
+		"source" : "/home/monouk/ros2_ws/build/tictactoe_msgs/tictactoe_msgs__rs"
+	}
+}

@@ -1,0 +1,4 @@
+[console_scripts]
+keyboard_publisher = tictactoe_ros.keyboard_publisher:main
+keyboard_subscriber = tictactoe_ros.keyboard_subscriber:main
+

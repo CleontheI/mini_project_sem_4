@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-ad3ef38e999a8407929d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "tictactoe_msgs__py",
+					"jsonFile" : "directory-tictactoe_msgs__py-f5c1172b99b9075bbb18.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/monouk/ros2_ws/build/tictactoe_msgs/tictactoe_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "tictactoe_msgs__rs",
+					"jsonFile" : "directory-tictactoe_msgs__rs-01195b8524aee9a372b5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/monouk/ros2_ws/build/tictactoe_msgs/tictactoe_msgs__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "tictactoe_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_tictactoe_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_tictactoe_msgs_egg-8f92ef2d0d0341caf4fb.json",
+					"name" : "ament_cmake_python_build_tictactoe_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_tictactoe_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_tictactoe_msgs-7b2970910f1a1b1e3fef.json",
+					"name" : "ament_cmake_python_copy_tictactoe_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs-31f03269cc79fbb91d10.json",
+					"name" : "tictactoe_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__cpp-7edaf655312edccd5c2c.json",
+					"name" : "tictactoe_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "tictactoe_msgs__py::@f5dc8f0dbe8a4b5d00b3",
+					"jsonFile" : "target-tictactoe_msgs__py-483de1d073ba6d092b85.json",
+					"name" : "tictactoe_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_generator_c-b4292ee6d27240ce32f2.json",
+					"name" : "tictactoe_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_generator_py-694129e9d16c625bff28.json",
+					"name" : "tictactoe_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_typesupport_c-55fba6d8be4ddbd223a9.json",
+					"name" : "tictactoe_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_typesupport_c__pyext-5b067072acb9f55dff78.json",
+					"name" : "tictactoe_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_typesupport_cpp-d75c6dbb7c262482ffd1.json",
+					"name" : "tictactoe_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_typesupport_fastrtps_c-da986ba0e46ca59fdf7e.json",
+					"name" : "tictactoe_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_typesupport_fastrtps_c__pyext-680c45e9aa3ac572f42c.json",
+					"name" : "tictactoe_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_typesupport_fastrtps_cpp-488aac98dfaa08b54182.json",
+					"name" : "tictactoe_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_typesupport_introspection_c-42c73ce0c26948aba4a7.json",
+					"name" : "tictactoe_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_typesupport_introspection_c__pyext-df5e6a9edae08f426ea6.json",
+					"name" : "tictactoe_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs__rosidl_typesupport_introspection_cpp-b09c2c0e6265a942e4ed.json",
+					"name" : "tictactoe_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "tictactoe_msgs__rs::@bd11d0d8366e6bbde3f6",
+					"jsonFile" : "target-tictactoe_msgs__rs-7bd2edf1fd401e1285ce.json",
+					"name" : "tictactoe_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tictactoe_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tictactoe_msgs_uninstall-efc35c8a503b37b317be.json",
+					"name" : "tictactoe_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c70ec2a721b200d6802b.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/monouk/ros2_ws/build/tictactoe_msgs",
+		"source" : "/home/monouk/ros2_ws/src/tictactoe_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

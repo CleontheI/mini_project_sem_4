@@ -1,0 +1,6 @@
+{
+  "package_name": "tictactoe_msgs",
+  "non_idl_tuples": [
+    "/home/monouk/ros2_ws/src/tictactoe_msgs:msg/TicTacToeMove.msg"
+  ]
+}

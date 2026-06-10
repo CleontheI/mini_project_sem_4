@@ -1,0 +1,41 @@
+[0.850s] Invoking command in '/home/monouk/ros2_ws/src/tictactoe_ros': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/monouk/ros2_ws/build/tictactoe_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tictactoe_ros build --build-base /home/monouk/ros2_ws/build/tictactoe_ros/build install --record /home/monouk/ros2_ws/build/tictactoe_ros/install.log --single-version-externally-managed install_data
+[1.081s] running egg_info
+[1.082s] creating ../../build/tictactoe_ros/tictactoe_ros.egg-info
+[1.082s] writing ../../build/tictactoe_ros/tictactoe_ros.egg-info/PKG-INFO
+[1.082s] writing dependency_links to ../../build/tictactoe_ros/tictactoe_ros.egg-info/dependency_links.txt
+[1.082s] writing entry points to ../../build/tictactoe_ros/tictactoe_ros.egg-info/entry_points.txt
+[1.083s] writing requirements to ../../build/tictactoe_ros/tictactoe_ros.egg-info/requires.txt
+[1.083s] writing top-level names to ../../build/tictactoe_ros/tictactoe_ros.egg-info/top_level.txt
+[1.083s] writing manifest file '../../build/tictactoe_ros/tictactoe_ros.egg-info/SOURCES.txt'
+[1.086s] reading manifest file '../../build/tictactoe_ros/tictactoe_ros.egg-info/SOURCES.txt'
+[1.087s] writing manifest file '../../build/tictactoe_ros/tictactoe_ros.egg-info/SOURCES.txt'
+[1.087s] running build
+[1.087s] running build_py
+[1.087s] creating /home/monouk/ros2_ws/build/tictactoe_ros/build
+[1.087s] creating /home/monouk/ros2_ws/build/tictactoe_ros/build/lib
+[1.088s] creating /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros
+[1.088s] copying tictactoe_ros/keyboard_subscriber.py -> /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros
+[1.088s] copying tictactoe_ros/keyboard_publisher.py -> /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros
+[1.089s] copying tictactoe_ros/__init__.py -> /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros
+[1.089s] running install
+[1.090s] running install_lib
+[1.091s] creating /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros
+[1.091s] copying /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros/keyboard_subscriber.py -> /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros
+[1.092s] copying /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros/keyboard_publisher.py -> /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros
+[1.092s] copying /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros/__init__.py -> /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros
+[1.092s] byte-compiling /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros/keyboard_subscriber.py to keyboard_subscriber.cpython-310.pyc
+[1.093s] byte-compiling /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros/keyboard_publisher.py to keyboard_publisher.cpython-310.pyc
+[1.094s] byte-compiling /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros/__init__.py to __init__.cpython-310.pyc
+[1.094s] running install_data
+[1.094s] creating /home/monouk/ros2_ws/install/tictactoe_ros/share/ament_index
+[1.095s] creating /home/monouk/ros2_ws/install/tictactoe_ros/share/ament_index/resource_index
+[1.095s] creating /home/monouk/ros2_ws/install/tictactoe_ros/share/ament_index/resource_index/packages
+[1.095s] copying resource/tictactoe_ros -> /home/monouk/ros2_ws/install/tictactoe_ros/share/ament_index/resource_index/packages
+[1.095s] copying package.xml -> /home/monouk/ros2_ws/install/tictactoe_ros/share/tictactoe_ros
+[1.096s] running install_egg_info
+[1.098s] Copying ../../build/tictactoe_ros/tictactoe_ros.egg-info to /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros-0.0.0-py3.10.egg-info
+[1.099s] running install_scripts
+[1.121s] Installing keyboard_publisher script to /home/monouk/ros2_ws/install/tictactoe_ros/lib/tictactoe_ros
+[1.121s] Installing keyboard_subscriber script to /home/monouk/ros2_ws/install/tictactoe_ros/lib/tictactoe_ros
+[1.121s] writing list of installed files to '/home/monouk/ros2_ws/build/tictactoe_ros/install.log'
+[1.147s] Invoked command in '/home/monouk/ros2_ws/src/tictactoe_ros' returned '0': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/monouk/ros2_ws/build/tictactoe_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tictactoe_ros build --build-base /home/monouk/ros2_ws/build/tictactoe_ros/build install --record /home/monouk/ros2_ws/build/tictactoe_ros/install.log --single-version-externally-managed install_data

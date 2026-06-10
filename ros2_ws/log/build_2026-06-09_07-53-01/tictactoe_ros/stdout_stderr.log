@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/tictactoe_ros/tictactoe_ros.egg-info
+writing ../../build/tictactoe_ros/tictactoe_ros.egg-info/PKG-INFO
+writing dependency_links to ../../build/tictactoe_ros/tictactoe_ros.egg-info/dependency_links.txt
+writing entry points to ../../build/tictactoe_ros/tictactoe_ros.egg-info/entry_points.txt
+writing requirements to ../../build/tictactoe_ros/tictactoe_ros.egg-info/requires.txt
+writing top-level names to ../../build/tictactoe_ros/tictactoe_ros.egg-info/top_level.txt
+writing manifest file '../../build/tictactoe_ros/tictactoe_ros.egg-info/SOURCES.txt'
+reading manifest file '../../build/tictactoe_ros/tictactoe_ros.egg-info/SOURCES.txt'
+writing manifest file '../../build/tictactoe_ros/tictactoe_ros.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/monouk/ros2_ws/build/tictactoe_ros/build
+creating /home/monouk/ros2_ws/build/tictactoe_ros/build/lib
+creating /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros
+copying tictactoe_ros/keyboard_subscriber.py -> /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros
+copying tictactoe_ros/keyboard_publisher.py -> /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros
+copying tictactoe_ros/__init__.py -> /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros
+running install
+running install_lib
+creating /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros
+copying /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros/keyboard_subscriber.py -> /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros
+copying /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros/keyboard_publisher.py -> /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros
+copying /home/monouk/ros2_ws/build/tictactoe_ros/build/lib/tictactoe_ros/__init__.py -> /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros
+byte-compiling /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros/keyboard_subscriber.py to keyboard_subscriber.cpython-310.pyc
+byte-compiling /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros/keyboard_publisher.py to keyboard_publisher.cpython-310.pyc
+byte-compiling /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/monouk/ros2_ws/install/tictactoe_ros/share/ament_index
+creating /home/monouk/ros2_ws/install/tictactoe_ros/share/ament_index/resource_index
+creating /home/monouk/ros2_ws/install/tictactoe_ros/share/ament_index/resource_index/packages
+copying resource/tictactoe_ros -> /home/monouk/ros2_ws/install/tictactoe_ros/share/ament_index/resource_index/packages
+copying package.xml -> /home/monouk/ros2_ws/install/tictactoe_ros/share/tictactoe_ros
+running install_egg_info
+Copying ../../build/tictactoe_ros/tictactoe_ros.egg-info to /home/monouk/ros2_ws/install/tictactoe_ros/lib/python3.10/site-packages/tictactoe_ros-0.0.0-py3.10.egg-info
+running install_scripts
+Installing keyboard_publisher script to /home/monouk/ros2_ws/install/tictactoe_ros/lib/tictactoe_ros
+Installing keyboard_subscriber script to /home/monouk/ros2_ws/install/tictactoe_ros/lib/tictactoe_ros
+writing list of installed files to '/home/monouk/ros2_ws/build/tictactoe_ros/install.log'
